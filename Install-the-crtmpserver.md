@@ -7,3 +7,9 @@ sudo cp /etc/crtmpserver/applications/flvplayback.lua /etc/crtmpserver/applicati
 STEP 11: Edit flvplayback.lua file
 Open the file in nano editor:
 sudo nano /etc/crtmpserver/applications/flvplayback.lua
+
+STEP 12: Save and Exit <br />
+Ctrl O
+Enter
+Ctrl X
+
