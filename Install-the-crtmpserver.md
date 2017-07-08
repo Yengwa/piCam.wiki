@@ -15,4 +15,5 @@ Ctrl X <br />
 
 To be clear, you press the Control key and the letter “O” at the same time. Then press the enter key. Then press the Control and “X” key at the same time.
 
-STEP 13: Restart crtmpserver
+STEP 13: Restart crtmpserver <br />
+sudo /etc/init.d/crtmpserver restart
