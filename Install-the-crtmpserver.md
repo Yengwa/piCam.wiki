@@ -9,7 +9,7 @@ Open the file in nano editor:
 sudo nano /etc/crtmpserver/applications/flvplayback.lua
 
 STEP 12: Save and Exit <br />
-Ctrl O
-Enter
-Ctrl X
+Ctrl O <br />
+Enter <br />
+Ctrl X <br />
 
