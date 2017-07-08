@@ -17,8 +17,3 @@ sudo lighttpd-enable-mod fastcgi<br />
 STEP 4: Create a PHP WEB Page:<br />
 sudo nano /var/www/html/php.php
 
-STEP 12: Save and Exit 
-Ctrl O
-Enter
-Ctrl X
-
