@@ -15,3 +15,4 @@ http:/10.1.15.94/php.php
 Again, you should use your IP address. If you did things correctly you should have a page come up with lots of tables describing php configuration
 
 STEP 8: Reboot Your Computer
+sudo reboot
